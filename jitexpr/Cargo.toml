@@ -3,12 +3,9 @@ name = "jitexpr"
 version = "0.1.0"
 edition = "2024"
 license = "MIT"
-homepage = "https://github.com/kkkqkx123/tantivy"
-repository = "https://github.com/kkkqkx123/tantivy"
+homepage = "https://github.com/quickwit-oss/tantivy"
+repository = "https://github.com/quickwit-oss/tantivy"
 description = "JIT-compiled expression evaluation for tantivy"
-
-[lib]
-name = "jitexpr"
 
 [dependencies]
 cranelift = "0.134.3"

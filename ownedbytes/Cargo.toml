@@ -6,13 +6,10 @@ edition = "2021"
 description = "Expose data as static slice"
 license = "MIT"
 documentation = "https://docs.rs/ownedbytes/"
-homepage = "https://github.com/kkkqkx123/tantivy"
-repository = "https://github.com/kkkqkx123/tantivy"
+homepage = "https://github.com/quickwit-oss/tantivy"
+repository = "https://github.com/quickwit-oss/tantivy"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
-
-[lib]
-name = "ownedbytes"
 
 [dependencies]
 stable_deref_trait = "1.2.0"

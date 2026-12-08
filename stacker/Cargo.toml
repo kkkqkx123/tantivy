@@ -3,14 +3,9 @@ name = "tantivy-stacker"
 version = "0.27.0"
 edition = "2024"
 license = "MIT"
-homepage = "https://github.com/kkkqkx123/tantivy"
-repository = "https://github.com/kkkqkx123/tantivy"
+homepage = "https://github.com/quickwit-oss/tantivy"
+repository = "https://github.com/quickwit-oss/tantivy"
 description = "term hashmap used for indexing"
-
-[lib]
-# Keep the library name stable across the package rename so intra-crate
-# doctests and dependents' imports are unaffected.
-name = "tantivy_stacker"
 
 [dependencies]
 murmurhash32 = "0.4"
